@@ -1,7 +1,6 @@
-publiccodeYmlVersion: "0.2"
+publiccodeYmlVersion: "0"
 name: La Mia Città
-url: "https://github.com/comunedibari/lamiacitta.git"
-softwareVersion: "2021-03-03"    # Optional
+url: "https://github.com/comunedibari/lamiacitta"
 releaseDate: "2021-03-03"
 platforms:
   - web
@@ -15,31 +14,29 @@ softwareType: "standalone/web"
 
 description:
   it:
-    localisedName: La Mia Città   # Optional
-    genericName: Gestionale servizi socio sanitari
+    localisedName: La Mia Città
     shortDescription: >
-          Gestione documenti e processi collegati
-          al concetto di cartella socio sanitaria.
+      Gestione documenti e processi collegati
+      al concetto di cartella socio sanitaria.
 
     longDescription: >
-          Gestione documenti e processi collegati
-          al concetto di cartella socio sanitaria.
-          Comprende le seguenti funzionalità:
-          * segretariato sociale e Punto Unico di Accesso
-          * anagrafica assistiti con gestione delle famiglie e reti amicali
-          * cartella socio sanitaria con progetti, interventi, provvedimenti e accessi
-          * app con la quale gli operatori registrano accessi e prestazioni
-          * webapp per la registrazione di accessi e prestazioni avvenuti in ambulatorio
-          * vari altri moduli tra cui bandi e graduatorie, servizi alla persona, reportistica
-
+      Gestione documenti e processi collegati
+      al concetto di cartella socio sanitaria.
+      Comprende le seguenti funzionalità:
+      * segretariato sociale e Punto Unico di Accesso
+      * anagrafica assistiti con gestione delle famiglie e reti amicali
+      * cartella socio sanitaria con progetti, interventi, provvedimenti e accessi
+      * app con la quale gli operatori registrano accessi e prestazioni
+      * webapp per la registrazione di accessi e prestazioni avvenuti in ambulatorio
+      * vari altri moduli tra cui bandi e graduatorie, servizi alla persona, reportistica
 
     features:
-       - segretariato sociale e Punto Unico di Accesso
-       - anagrafica assistiti con gestione delle famiglie e reti amicali
-       - cartella socio sanitaria con progetti, interventi, provvedimenti e accessi
-       - app con la quale gli operatori registrano accessi e prestazioni
-       - webapp per la registrazione di accessi e prestazioni avvenuti in ambulatorio
-       - vari altri moduli tra cui bandi e graduatorie, servizi alla persona, reportistica
+      - segretariato sociale e Punto Unico di Accesso
+      - anagrafica assistiti con gestione delle famiglie e reti amicali
+      - cartella socio sanitaria con progetti, interventi, provvedimenti e accessi
+      - app con la quale gli operatori registrano accessi e prestazioni
+      - webapp per la registrazione di accessi e prestazioni avvenuti in ambulatorio
+      - vari altri moduli tra cui bandi e graduatorie, servizi alla persona, reportistica
 
 legal:
   license: AGPL-3.0-or-later
@@ -58,10 +55,6 @@ maintenance:
       affiliation: Comune di Bari
 
 localisation:
-  localisationReady: no
+  localisationReady: false
   availableLanguages:
     - it
-it:
-  countryExtensionVersion: "0.2"
-  riuso:
-    codiceIPA: c_a662
